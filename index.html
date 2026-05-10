@@ -1,0 +1,170 @@
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MyRecipes</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="header">
+  <div class="container nav">
+
+    <a href="#" class="logo">
+      My<span>Recipes</span>
+    </a>
+
+    <nav class="menu" id="menu">
+      <a href="#hero">Главная</a>
+      <a href="#recipes">Рецепты</a>
+      <a href="#about">О нас</a>
+      <a href="#contacts">Контакты</a>
+    </nav>
+
+    <div class="nav-buttons">
+      <button class="search-btn">🔍</button>
+      <button class="burger" id="burger">☰</button>
+    </div>
+
+  </div>
+</header>
+
+<section class="hero" id="hero">
+
+  <div class="hero-overlay"></div>
+
+  <div class="container hero-content">
+
+    <span class="hero-tag">🍳 Лучшие домашние рецепты</span>
+
+    <h1>
+      Вкусные рецепты
+      <span>на каждый день</span>
+    </h1>
+
+    <p>
+      Простые блюда с понятными инструкциями,
+      красивыми фотографиями и быстрым приготовлением.
+    </p>
+
+    <div class="hero-buttons">
+      <a href="#recipes" class="btn btn-primary">Смотреть рецепты</a>
+      <a href="#about" class="btn btn-secondary">Подробнее</a>
+    </div>
+
+  </div>
+</section>
+
+<section class="recipes" id="recipes">
+
+  <div class="container">
+
+    <div class="section-top">
+
+      <div>
+        <span class="section-subtitle">Популярное</span>
+        <h2>Популярные рецепты</h2>
+      </div>
+
+      <button class="filter-btn" id="filterBtn">
+        Только быстрые
+      </button>
+
+    </div>
+
+    <div class="cards">
+
+      <article class="card" data-time="5">
+
+        <div class="card-image">
+          <img src="https://images.unsplash.com/photo-1510693206972-df098062cb71?q=80&w=1200&auto=format&fit=crop" alt="Яичница">
+        </div>
+
+        <div class="card-content">
+
+            <div class="card-top">
+                <span class="badge green">Быстро</span>
+                <span class="time">5 мин</span>
+            </div>
+        <h3>Яичница</h3>
+          </div>
+
+          <h3>Овощной салат</h3>
+
+          <p>
+            Свежий салат с овощами,
+            сыром и ароматной заправкой.
+          </p>
+
+          <button class="card-btn">Открыть рецепт</button>
+
+        </div>
+
+      </article>
+
+    </div>
+
+  </div>
+
+</section>
+
+<section class="about" id="about">
+
+  <div class="container about-wrapper">
+
+    <div class="about-text">
+
+      <span class="section-subtitle">О проекте</span>
+
+      <h2>Готовьте вкусно и легко</h2>
+
+      <p>
+        MyRecipes — это современный сайт с красивыми
+        и простыми рецептами.
+      </p>
+
+      <ul>
+        <li>✔ Пошаговые инструкции</li>
+        <li>✔ Красивые фотографии</li>
+        <li>✔ Простые ингредиенты</li>
+        <li>✔ Быстрый поиск</li>
+      </ul>
+
+    </div>
+
+    <div class="about-image">
+      <img src="https://images.unsplash.com/photo-1490645935967-10de6ba17061?q=80&w=1200&auto=format&fit=crop" alt="Cooking">
+    </div>
+
+  </div>
+
+</section>
+
+<footer class="footer" id="contacts">
+
+  <div class="container footer-content">
+
+    <div>
+      <h3>MyRecipes</h3>
+      <p>Вкусные рецепты на каждый день.</p>
+    </div>
+
+    <div class="footer-links">
+      <a href="#">Instagram</a>
+      <a href="#">Telegram</a>
+      <a href="#">YouTube</a>
+    </div>
+
+  </div>
+
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
+</html>
